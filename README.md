@@ -57,3 +57,7 @@ Close Main Hall in Northline Forum. Inspect Live Editorial Desk, Atlas Migration
 ## Public walkthrough
 
 [Try Run of Show](https://rudhmilaa.github.io/run-of-show/). Each Pages build runs the solver and checks publishing and conflict handling against a temporary database. The browser uses those results and keeps each visitor’s published versions in memory. Run the local stack above for fresh solver requests and SQLite persistence.
+
+## Live server
+
+Build with `docker build -t run-of-show .` and run `docker run --rm -p 10000:10000 run-of-show`. Open http://localhost:10000/ and check /api/health. The same container serves the UI and FastAPI. Each repair runs CP-SAT on demand. A browser session uses a private temporary SQLite database, reclaimed after 30 idle minutes on a subsequent request. Restarting the single instance clears demo state. The Render blueprint uses the Dockerfile and the free instance plan.

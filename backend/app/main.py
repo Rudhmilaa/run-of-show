@@ -5,7 +5,8 @@ from __future__ import annotations
 import uuid
 from pathlib import Path
 
-from fastapi import FastAPI
+from fastapi import FastAPI, Depends, Request
+from threading import BoundedSemaphore
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
@@ -32,24 +33,34 @@ OBJECTIVE = [
 ]
 
 
-def create_app(db_path: Path | None = None) -> FastAPI:
-    database = Database(db_path or DEFAULT_DB)
-    database.seed_if_empty()
-    app = FastAPI(title="Run of Show")
-    app.add_middleware(
-        CORSMiddleware,
-        allow_origins=["http://127.0.0.1:5173", "http://localhost:5173"],
-        allow_methods=["*"],
-        allow_headers=["*"],
-    )
-    app.state.db = database
+def create_app(db_path: Path | None = None, *, sessions=None) -> FastAPI:
+    app = FastAPI()
+    slots = BoundedSemaphore(2)
+    if sessions is None:
+        app.state.db = Database(db_path or DEFAULT_DB)
+        app.state.db.seed_if_empty()
+        app.add_middleware(
+            CORSMiddleware, allow_origins=["http://127.0.0.1:5173", "http://localhost:5173"],
+            allow_methods=["*"], allow_headers=["*"],
+        )
+
+    def current_db(request: Request):
+        if sessions is None:
+            yield app.state.db
+        else:
+            with sessions.acquire(request.headers.get("x-demo-session", ""), request.method == "POST") as db:
+                yield db
+
+    @app.get("/api/health")
+    def health():
+        return {"ok": True}
 
     @app.get("/api/scenarios")
     def list_scenarios():
         return [{"id": scenario_id, "name": load_scenario(scenario_id).name} for scenario_id in fixture_ids()]
 
     @app.get("/api/scenario", response_model=ScenarioResponse)
-    def get_scenario(id: str = "northline"):
+    def get_scenario(id: str = "northline", database: Database = Depends(current_db)):
         try:
             scenario = load_scenario(id)
             published = database.published_head(id)
@@ -64,7 +75,7 @@ def create_app(db_path: Path | None = None) -> FastAPI:
         )
 
     @app.post("/api/repairs", response_model=RepairResponse)
-    def create_repair(body: RepairRequest):
+    def create_repair(body: RepairRequest, database: Database = Depends(current_db)):
         try:
             version = database.get_version(body.version_id)
             scenario = load_scenario(body.scenario_id)
@@ -86,7 +97,14 @@ def create_app(db_path: Path | None = None) -> FastAPI:
         if updates:
             working = working.model_copy(update=updates)
         limit = min(max(body.time_limit_seconds, 0.1), 10.0)
-        result = solve(working, time_limit_seconds=limit)
+        if sessions is not None:
+            limit = min(limit, 2.0)
+        if not slots.acquire(blocking=False):
+            return _error(503, "busy", "Both solvers are busy. Try again in a moment.")
+        try:
+            result = solve(working, time_limit_seconds=limit)
+        finally:
+            slots.release()
         changes, summary, conflicts, hard = explain(working, result.assignments)
         closure = working.closure.model_dump() if working.closure is not None else None
         repair = RepairResponse(
@@ -119,14 +137,14 @@ def create_app(db_path: Path | None = None) -> FastAPI:
         return repair
 
     @app.get("/api/repairs/{repair_id}", response_model=RepairResponse)
-    def get_repair(repair_id: str):
+    def get_repair(repair_id: str, database: Database = Depends(current_db)):
         try:
             return database.get_repair(repair_id)
         except NotFound as exc:
             return _error(404, "not_found", exc.message)
 
     @app.post("/api/versions", response_model=PublishResponse)
-    def publish_version(body: PublishRequest):
+    def publish_version(body: PublishRequest, database: Database = Depends(current_db)):
         try:
             version = database.publish(body.repair_id, body.base_version_id)
         except NotFound as exc:
@@ -149,13 +167,13 @@ def create_app(db_path: Path | None = None) -> FastAPI:
         return PublishResponse(version=version)
 
     @app.post("/api/scenario/reset", response_model=ScenarioResponse)
-    def reset_scenario(body: ResetRequest):
+    def reset_scenario(body: ResetRequest, database: Database = Depends(current_db)):
         try:
             load_scenario(body.scenario_id)
         except KeyError:
             return _error(404, "not_found", f"Scenario {body.scenario_id} was not found.")
         database.reset(body.scenario_id)
-        return get_scenario(body.scenario_id)
+        return get_scenario(body.scenario_id, database)
 
     return app
 

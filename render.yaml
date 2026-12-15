@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: rudhmilaa-run-of-show
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
