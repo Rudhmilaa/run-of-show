@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { fetchScenario, fetchScenarios, publishRepair, requestRepair, resetScenario } from "./api";
+import { browserDemo, fetchScenario, fetchScenarios, publishRepair, requestRepair, resetScenario } from "./api";
 import { ChangeList } from "./components/ChangeList";
 import { ScheduleGrid } from "./components/ScheduleGrid";
 import { SessionDetail } from "./components/SessionDetail";
@@ -138,6 +138,7 @@ export function App() {
       <header className="top">
         <div>
           <p className="kicker">Run of Show</p>
+          {browserDemo && <p className="notes">Interactive demo · CP-SAT repairs were computed at build time. Publishing affects only this tab. Reset to try again.</p>}
           <h1>{scenario?.name ?? "Loading the schedule"}</h1>
           {scenario && <p className="notes">{scenario.notes}</p>}
         </div>
@@ -153,7 +154,7 @@ export function App() {
             </select>
           </label>
           {head && <p className="version">Published v{head.number}</p>}
-          <button type="button" onClick={closeRoom} disabled={!scenario || !head || busy !== null}>
+          <button type="button" onClick={closeRoom} disabled={!scenario || !head || busy !== null || (browserDemo && head.number > 1)}>
             {busy === "repair" ? "Repairing…" : closeLabel}
           </button>
           <button type="button" onClick={() => publish()} disabled={!canPublish || busy !== null}>

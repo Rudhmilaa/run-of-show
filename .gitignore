@@ -8,3 +8,5 @@ backend/benchmarks/*.json
 frontend/node_modules/
 frontend/dist/
 .DS_Store
+
+frontend/public/demo.json
