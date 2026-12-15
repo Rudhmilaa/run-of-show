@@ -1,0 +1,147 @@
+{
+  "id": "over-capacity",
+  "name": "Not enough seats",
+  "seed": 20261215,
+  "slot_minutes": 15,
+  "day_start_label": "09:00",
+  "day_start_slot": 0,
+  "day_end_slot": 8,
+  "cutoff_slot": 2,
+  "rooms": [
+    {
+      "id": "hall",
+      "name": "Hall",
+      "capacity": 100,
+      "features": [
+        "slides",
+        "recording"
+      ]
+    },
+    {
+      "id": "seminar",
+      "name": "Seminar",
+      "capacity": 20,
+      "features": [
+        "slides"
+      ]
+    }
+  ],
+  "speakers": [
+    {
+      "id": "ada-fern",
+      "name": "Ada Fern",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 8
+        }
+      ]
+    },
+    {
+      "id": "ben-ito",
+      "name": "Ben Ito",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 8
+        }
+      ]
+    },
+    {
+      "id": "cira-holm",
+      "name": "Cira Holm",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 8
+        }
+      ]
+    },
+    {
+      "id": "dev-patel",
+      "name": "Dev Patel",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 8
+        }
+      ]
+    }
+  ],
+  "sessions": [
+    {
+      "id": "welcome",
+      "title": "Welcome",
+      "speaker_ids": [
+        "ada-fern"
+      ],
+      "duration_slots": 2,
+      "attendees": 40,
+      "required_features": [
+        "slides"
+      ],
+      "original_room_id": "hall",
+      "original_start_slot": 0
+    },
+    {
+      "id": "already-going",
+      "title": "Already Going",
+      "speaker_ids": [
+        "ben-ito"
+      ],
+      "duration_slots": 2,
+      "attendees": 12,
+      "required_features": [
+        "slides"
+      ],
+      "original_room_id": "seminar",
+      "original_start_slot": 0
+    },
+    {
+      "id": "town-hall",
+      "title": "Town Hall",
+      "speaker_ids": [
+        "cira-holm"
+      ],
+      "duration_slots": 2,
+      "attendees": 80,
+      "required_features": [
+        "slides"
+      ],
+      "original_room_id": "hall",
+      "original_start_slot": 2
+    },
+    {
+      "id": "office-hours",
+      "title": "Office Hours",
+      "speaker_ids": [
+        "dev-patel"
+      ],
+      "duration_slots": 2,
+      "attendees": 15,
+      "required_features": [
+        "slides"
+      ],
+      "original_room_id": "hall",
+      "original_start_slot": 4
+    }
+  ],
+  "closure": {
+    "room_id": "hall",
+    "start_slot": 2,
+    "end_slot": 8
+  },
+  "notes": "The hall closes at 9:30 a.m. Town Hall needs 80 seats and the seminar holds 20.",
+  "parameters": {
+    "seed": 20261215,
+    "slot_minutes": 15,
+    "day_start": "09:00",
+    "day_end_slot": 8,
+    "cutoff_slot": 2,
+    "closure": {
+      "room_id": "hall",
+      "start_slot": 2,
+      "end_slot": 8
+    }
+  }
+}

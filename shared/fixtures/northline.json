@@ -1,0 +1,1328 @@
+{
+  "id": "northline",
+  "name": "Northline Forum",
+  "seed": 20261215,
+  "slot_minutes": 15,
+  "day_start_label": "09:00",
+  "day_start_slot": 0,
+  "day_end_slot": 36,
+  "cutoff_slot": 16,
+  "rooms": [
+    {
+      "id": "main-hall",
+      "name": "Main Hall",
+      "capacity": 320,
+      "features": [
+        "stage",
+        "slides",
+        "recording"
+      ]
+    },
+    {
+      "id": "lecture-b",
+      "name": "Lecture B",
+      "capacity": 160,
+      "features": [
+        "slides",
+        "recording",
+        "whiteboards",
+        "power"
+      ]
+    },
+    {
+      "id": "lecture-c",
+      "name": "Lecture C",
+      "capacity": 90,
+      "features": [
+        "slides"
+      ]
+    },
+    {
+      "id": "river",
+      "name": "River Room",
+      "capacity": 70,
+      "features": [
+        "slides",
+        "hybrid"
+      ]
+    },
+    {
+      "id": "loft",
+      "name": "Workshop Loft",
+      "capacity": 32,
+      "features": [
+        "whiteboards",
+        "power"
+      ]
+    },
+    {
+      "id": "studio",
+      "name": "Studio",
+      "capacity": 20,
+      "features": [
+        "whiteboards",
+        "recording"
+      ]
+    }
+  ],
+  "speakers": [
+    {
+      "id": "ava-quist",
+      "name": "Ava Quist",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "sam-okada",
+      "name": "Sam Okada",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "alex-okonkwo",
+      "name": "Alex Okonkwo",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "jordan-hale",
+      "name": "Jordan Hale",
+      "availability": [
+        {
+          "start_slot": 26,
+          "end_slot": 28
+        }
+      ]
+    },
+    {
+      "id": "riley-chen",
+      "name": "Riley Chen",
+      "availability": [
+        {
+          "start_slot": 20,
+          "end_slot": 26
+        }
+      ]
+    },
+    {
+      "id": "morgan-feld",
+      "name": "Morgan Feld",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "nina-basu",
+      "name": "Nina Basu",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "harper-doyle",
+      "name": "Harper Doyle",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "chris-amari",
+      "name": "Chris Amari",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "lane-vogel",
+      "name": "Lane Vogel",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "zora-nel",
+      "name": "Zora Nel",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "farid-hassan",
+      "name": "Farid Hassan",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "david-serrano",
+      "name": "David Serrano",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "chioma-nwachukwu",
+      "name": "Chioma Nwachukwu",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "freya-moss",
+      "name": "Freya Moss",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "leo-markovic",
+      "name": "Leo Markovic",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "owen-prieto",
+      "name": "Owen Prieto",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "quinn-harper",
+      "name": "Quinn Harper",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "xavier-bloom",
+      "name": "Xavier Bloom",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "ines-moreau",
+      "name": "Ines Moreau",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "mina-cho",
+      "name": "Mina Cho",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "tara-qureshi",
+      "name": "Tara Qureshi",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "greta-paulsen",
+      "name": "Greta Paulsen",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "yara-hassan",
+      "name": "Yara Hassan",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "hugo-brandt",
+      "name": "Hugo Brandt",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "isla-kent",
+      "name": "Isla Kent",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "esme-gold",
+      "name": "Esme Gold",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "elio-vargas",
+      "name": "Elio Vargas",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "leila-nassif",
+      "name": "Leila Nassif",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "rosa-mendez",
+      "name": "Rosa Mendez",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "petra-lang",
+      "name": "Petra Lang",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "paolo-ricci",
+      "name": "Paolo Ricci",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "kira-santos",
+      "name": "Kira Santos",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "vera-novak",
+      "name": "Vera Novak",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "hiroshi-mori",
+      "name": "Hiroshi Mori",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "noah-ikejiani",
+      "name": "Noah Ikejiani",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "nils-berg",
+      "name": "Nils Berg",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "simon-pfeiffer",
+      "name": "Simon Pfeiffer",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "theo-marchetti",
+      "name": "Theo Marchetti",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "ruth-penhaligon",
+      "name": "Ruth Penhaligon",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "saskia-holm",
+      "name": "Saskia Holm",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "jamal-adebayo",
+      "name": "Jamal Adebayo",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "umar-siddiq",
+      "name": "Umar Siddiq",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "annette-kwon",
+      "name": "Annette Kwon",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "boris-leclerc",
+      "name": "Boris Leclerc",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "maya-ellison",
+      "name": "Maya Ellison",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "calvin-broome",
+      "name": "Calvin Broome",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "jules-oberlin",
+      "name": "Jules Oberlin",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "olivia-tran",
+      "name": "Olivia Tran",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    },
+    {
+      "id": "willa-choi",
+      "name": "Willa Choi",
+      "availability": [
+        {
+          "start_slot": 0,
+          "end_slot": 36
+        }
+      ]
+    }
+  ],
+  "sessions": [
+    {
+      "id": "what-the-caption-left-out",
+      "title": "What the Caption Left Out",
+      "speaker_ids": [
+        "zora-nel"
+      ],
+      "duration_slots": 4,
+      "attendees": 157,
+      "required_features": [
+        "slides",
+        "recording"
+      ],
+      "original_room_id": "main-hall",
+      "original_start_slot": 0
+    },
+    {
+      "id": "the-morning-dispatch",
+      "title": "The Morning Dispatch",
+      "speaker_ids": [
+        "freya-moss"
+      ],
+      "duration_slots": 4,
+      "attendees": 68,
+      "required_features": [
+        "slides",
+        "recording"
+      ],
+      "original_room_id": "lecture-b",
+      "original_start_slot": 0
+    },
+    {
+      "id": "margin-notes-on-the-city",
+      "title": "Margin Notes on the City",
+      "speaker_ids": [
+        "xavier-bloom"
+      ],
+      "duration_slots": 4,
+      "attendees": 43,
+      "required_features": [
+        "slides"
+      ],
+      "original_room_id": "lecture-c",
+      "original_start_slot": 0
+    },
+    {
+      "id": "a-short-history-of-the-blue-pencil",
+      "title": "A Short History of the Blue Pencil",
+      "speaker_ids": [
+        "elio-vargas"
+      ],
+      "duration_slots": 4,
+      "attendees": 33,
+      "required_features": [
+        "slides"
+      ],
+      "original_room_id": "river",
+      "original_start_slot": 0
+    },
+    {
+      "id": "transcription-after-dark",
+      "title": "Transcription after Dark",
+      "speaker_ids": [
+        "noah-ikejiani"
+      ],
+      "duration_slots": 4,
+      "attendees": 20,
+      "required_features": [
+        "whiteboards"
+      ],
+      "original_room_id": "loft",
+      "original_start_slot": 0
+    },
+    {
+      "id": "how-a-schedule-learns",
+      "title": "How a Schedule Learns",
+      "speaker_ids": [
+        "saskia-holm"
+      ],
+      "duration_slots": 2,
+      "attendees": 11,
+      "required_features": [
+        "whiteboards"
+      ],
+      "original_room_id": "studio",
+      "original_start_slot": 0
+    },
+    {
+      "id": "desk-copies-and-other-myths",
+      "title": "Desk Copies and Other Myths",
+      "speaker_ids": [
+        "jamal-adebayo"
+      ],
+      "duration_slots": 2,
+      "attendees": 10,
+      "required_features": [
+        "whiteboards"
+      ],
+      "original_room_id": "studio",
+      "original_start_slot": 2
+    },
+    {
+      "id": "proofs-pies-and-page-counts",
+      "title": "Proofs, Pies, and Page Counts",
+      "speaker_ids": [
+        "farid-hassan"
+      ],
+      "duration_slots": 4,
+      "attendees": 158,
+      "required_features": [
+        "slides",
+        "recording"
+      ],
+      "original_room_id": "main-hall",
+      "original_start_slot": 4
+    },
+    {
+      "id": "the-unmarked-door",
+      "title": "The Unmarked Door",
+      "speaker_ids": [
+        "leo-markovic"
+      ],
+      "duration_slots": 4,
+      "attendees": 70,
+      "required_features": [
+        "slides",
+        "recording"
+      ],
+      "original_room_id": "lecture-b",
+      "original_start_slot": 4
+    },
+    {
+      "id": "portals-passes-and-lanyards",
+      "title": "Portals, Passes, and Lanyards",
+      "speaker_ids": [
+        "ines-moreau"
+      ],
+      "duration_slots": 4,
+      "attendees": 44,
+      "required_features": [
+        "slides"
+      ],
+      "original_room_id": "lecture-c",
+      "original_start_slot": 4
+    },
+    {
+      "id": "field-recording-for-editors",
+      "title": "Field Recording for Editors",
+      "speaker_ids": [
+        "leila-nassif"
+      ],
+      "duration_slots": 4,
+      "attendees": 36,
+      "required_features": [
+        "slides"
+      ],
+      "original_room_id": "river",
+      "original_start_slot": 4
+    },
+    {
+      "id": "the-river-style-sheet",
+      "title": "The River Style Sheet",
+      "speaker_ids": [
+        "nils-berg"
+      ],
+      "duration_slots": 4,
+      "attendees": 19,
+      "required_features": [
+        "whiteboards"
+      ],
+      "original_room_id": "loft",
+      "original_start_slot": 4
+    },
+    {
+      "id": "the-second-proof",
+      "title": "The Second Proof",
+      "speaker_ids": [
+        "umar-siddiq"
+      ],
+      "duration_slots": 4,
+      "attendees": 12,
+      "required_features": [
+        "whiteboards"
+      ],
+      "original_room_id": "studio",
+      "original_start_slot": 4
+    },
+    {
+      "id": "footnotes-from-the-ferry",
+      "title": "Footnotes from the Ferry",
+      "speaker_ids": [
+        "david-serrano"
+      ],
+      "duration_slots": 3,
+      "attendees": 158,
+      "required_features": [
+        "slides",
+        "recording"
+      ],
+      "original_room_id": "main-hall",
+      "original_start_slot": 8
+    },
+    {
+      "id": "small-rooms-exact-words",
+      "title": "Small Rooms, Exact Words",
+      "speaker_ids": [
+        "owen-prieto"
+      ],
+      "duration_slots": 4,
+      "attendees": 67,
+      "required_features": [
+        "slides",
+        "recording"
+      ],
+      "original_room_id": "lecture-b",
+      "original_start_slot": 8
+    },
+    {
+      "id": "keeping-the-running-order",
+      "title": "Keeping the Running Order",
+      "speaker_ids": [
+        "mina-cho"
+      ],
+      "duration_slots": 4,
+      "attendees": 42,
+      "required_features": [
+        "slides"
+      ],
+      "original_room_id": "lecture-c",
+      "original_start_slot": 8
+    },
+    {
+      "id": "wayfinding-without-a-lobby",
+      "title": "Wayfinding without a Lobby",
+      "speaker_ids": [
+        "rosa-mendez"
+      ],
+      "duration_slots": 4,
+      "attendees": 35,
+      "required_features": [
+        "slides"
+      ],
+      "original_room_id": "river",
+      "original_start_slot": 8
+    },
+    {
+      "id": "carbon-paper-economics",
+      "title": "Carbon Paper Economics",
+      "speaker_ids": [
+        "simon-pfeiffer"
+      ],
+      "duration_slots": 4,
+      "attendees": 22,
+      "required_features": [
+        "whiteboards"
+      ],
+      "original_room_id": "loft",
+      "original_start_slot": 8
+    },
+    {
+      "id": "lights-lectern-ledger",
+      "title": "Lights, Lectern, Ledger",
+      "speaker_ids": [
+        "annette-kwon"
+      ],
+      "duration_slots": 4,
+      "attendees": 10,
+      "required_features": [
+        "whiteboards"
+      ],
+      "original_room_id": "studio",
+      "original_start_slot": 8
+    },
+    {
+      "id": "grid-systems-for-small-halls",
+      "title": "Grid Systems for Small Halls",
+      "speaker_ids": [
+        "chioma-nwachukwu"
+      ],
+      "duration_slots": 3,
+      "attendees": 159,
+      "required_features": [
+        "slides",
+        "recording"
+      ],
+      "original_room_id": "main-hall",
+      "original_start_slot": 11
+    },
+    {
+      "id": "cataloging-a-moving-target",
+      "title": "Cataloging a Moving Target",
+      "speaker_ids": [
+        "quinn-harper"
+      ],
+      "duration_slots": 4,
+      "attendees": 70,
+      "required_features": [
+        "slides",
+        "recording"
+      ],
+      "original_room_id": "lecture-b",
+      "original_start_slot": 12
+    },
+    {
+      "id": "the-last-galley",
+      "title": "The Last Galley",
+      "speaker_ids": [
+        "tara-qureshi"
+      ],
+      "duration_slots": 4,
+      "attendees": 42,
+      "required_features": [
+        "slides"
+      ],
+      "original_room_id": "lecture-c",
+      "original_start_slot": 12
+    },
+    {
+      "id": "folding-a-map-in-public",
+      "title": "Folding a Map in Public",
+      "speaker_ids": [
+        "petra-lang"
+      ],
+      "duration_slots": 3,
+      "attendees": 35,
+      "required_features": [
+        "slides"
+      ],
+      "original_room_id": "river",
+      "original_start_slot": 12
+    },
+    {
+      "id": "binding-lab",
+      "title": "Binding Lab",
+      "speaker_ids": [
+        "harper-doyle"
+      ],
+      "duration_slots": 16,
+      "attendees": 28,
+      "required_features": [
+        "whiteboards",
+        "power"
+      ],
+      "original_room_id": "loft",
+      "original_start_slot": 12
+    },
+    {
+      "id": "listening-for-the-next-panel",
+      "title": "Listening for the Next Panel",
+      "speaker_ids": [
+        "boris-leclerc"
+      ],
+      "duration_slots": 4,
+      "attendees": 10,
+      "required_features": [
+        "whiteboards"
+      ],
+      "original_room_id": "studio",
+      "original_start_slot": 12
+    },
+    {
+      "id": "plenary",
+      "title": "Plenary: What We Owe the Reader",
+      "speaker_ids": [
+        "ava-quist"
+      ],
+      "duration_slots": 5,
+      "attendees": 280,
+      "required_features": [
+        "slides",
+        "recording",
+        "stage"
+      ],
+      "original_room_id": "main-hall",
+      "original_start_slot": 14
+    },
+    {
+      "id": "the-annotated-corridor",
+      "title": "The Annotated Corridor",
+      "speaker_ids": [
+        "paolo-ricci"
+      ],
+      "duration_slots": 3,
+      "attendees": 35,
+      "required_features": [
+        "slides"
+      ],
+      "original_room_id": "river",
+      "original_start_slot": 15
+    },
+    {
+      "id": "metrics",
+      "title": "Metrics that Matter",
+      "speaker_ids": [
+        "morgan-feld"
+      ],
+      "duration_slots": 4,
+      "attendees": 80,
+      "required_features": [
+        "slides",
+        "recording"
+      ],
+      "original_room_id": "lecture-b",
+      "original_start_slot": 16
+    },
+    {
+      "id": "reading-the-colophon",
+      "title": "Reading the Colophon",
+      "speaker_ids": [
+        "greta-paulsen"
+      ],
+      "duration_slots": 3,
+      "attendees": 43,
+      "required_features": [
+        "slides"
+      ],
+      "original_room_id": "lecture-c",
+      "original_start_slot": 16
+    },
+    {
+      "id": "errata-as-a-design-practice",
+      "title": "Errata as a Design Practice",
+      "speaker_ids": [
+        "maya-ellison"
+      ],
+      "duration_slots": 4,
+      "attendees": 11,
+      "required_features": [
+        "whiteboards"
+      ],
+      "original_room_id": "studio",
+      "original_start_slot": 16
+    },
+    {
+      "id": "copy-desk",
+      "title": "Copy Desk Clinic",
+      "speaker_ids": [
+        "chris-amari"
+      ],
+      "duration_slots": 6,
+      "attendees": 30,
+      "required_features": [
+        "slides",
+        "hybrid"
+      ],
+      "original_room_id": "river",
+      "original_start_slot": 18
+    },
+    {
+      "id": "sponsor-showcase",
+      "title": "Sponsor Showcase",
+      "speaker_ids": [
+        "sam-okada"
+      ],
+      "duration_slots": 3,
+      "attendees": 40,
+      "required_features": [
+        "slides"
+      ],
+      "original_room_id": "main-hall",
+      "original_start_slot": 19
+    },
+    {
+      "id": "index-surgery",
+      "title": "Hands-on Index Surgery",
+      "speaker_ids": [
+        "riley-chen"
+      ],
+      "duration_slots": 6,
+      "attendees": 24,
+      "required_features": [
+        "whiteboards",
+        "power"
+      ],
+      "original_room_id": "lecture-b",
+      "original_start_slot": 20
+    },
+    {
+      "id": "serial-commas-serial-rooms",
+      "title": "Serial Commas, Serial Rooms",
+      "speaker_ids": [
+        "calvin-broome"
+      ],
+      "duration_slots": 4,
+      "attendees": 9,
+      "required_features": [
+        "whiteboards"
+      ],
+      "original_room_id": "studio",
+      "original_start_slot": 20
+    },
+    {
+      "id": "atlas",
+      "title": "Atlas Migration Stories",
+      "speaker_ids": [
+        "alex-okonkwo"
+      ],
+      "duration_slots": 4,
+      "attendees": 140,
+      "required_features": [
+        "slides",
+        "recording"
+      ],
+      "original_room_id": "main-hall",
+      "original_start_slot": 22
+    },
+    {
+      "id": "a-room-of-one-s-deadline",
+      "title": "A Room of One's Deadline",
+      "speaker_ids": [
+        "yara-hassan"
+      ],
+      "duration_slots": 4,
+      "attendees": 45,
+      "required_features": [
+        "slides"
+      ],
+      "original_room_id": "lecture-c",
+      "original_start_slot": 22
+    },
+    {
+      "id": "notes-toward-a-better-handout",
+      "title": "Notes toward a Better Handout",
+      "speaker_ids": [
+        "kira-santos"
+      ],
+      "duration_slots": 4,
+      "attendees": 33,
+      "required_features": [
+        "slides"
+      ],
+      "original_room_id": "river",
+      "original_start_slot": 24
+    },
+    {
+      "id": "a-primer-on-house-style",
+      "title": "A Primer on House Style",
+      "speaker_ids": [
+        "jules-oberlin"
+      ],
+      "duration_slots": 4,
+      "attendees": 9,
+      "required_features": [
+        "whiteboards"
+      ],
+      "original_room_id": "studio",
+      "original_start_slot": 24
+    },
+    {
+      "id": "live-editorial",
+      "title": "Live Editorial Desk",
+      "speaker_ids": [
+        "jordan-hale"
+      ],
+      "duration_slots": 2,
+      "attendees": 80,
+      "required_features": [
+        "slides",
+        "recording"
+      ],
+      "original_room_id": "main-hall",
+      "original_start_slot": 26
+    },
+    {
+      "id": "closing-the-loop-on-copy",
+      "title": "Closing the Loop on Copy",
+      "speaker_ids": [
+        "hugo-brandt"
+      ],
+      "duration_slots": 4,
+      "attendees": 44,
+      "required_features": [
+        "slides"
+      ],
+      "original_room_id": "lecture-c",
+      "original_start_slot": 26
+    },
+    {
+      "id": "field-notes",
+      "title": "Field Notes, Read Aloud",
+      "speaker_ids": [
+        "nina-basu"
+      ],
+      "duration_slots": 4,
+      "attendees": 110,
+      "required_features": [
+        "slides",
+        "recording"
+      ],
+      "original_room_id": "main-hall",
+      "original_start_slot": 28
+    },
+    {
+      "id": "paper-grain-and-other-constraints",
+      "title": "Paper Grain and Other Constraints",
+      "speaker_ids": [
+        "vera-novak"
+      ],
+      "duration_slots": 4,
+      "attendees": 35,
+      "required_features": [
+        "slides"
+      ],
+      "original_room_id": "river",
+      "original_start_slot": 28
+    },
+    {
+      "id": "seating-charts-and-second-thoughts",
+      "title": "Seating Charts and Second Thoughts",
+      "speaker_ids": [
+        "theo-marchetti"
+      ],
+      "duration_slots": 4,
+      "attendees": 22,
+      "required_features": [
+        "whiteboards"
+      ],
+      "original_room_id": "loft",
+      "original_start_slot": 28
+    },
+    {
+      "id": "setting-type-by-ear",
+      "title": "Setting Type by Ear",
+      "speaker_ids": [
+        "olivia-tran"
+      ],
+      "duration_slots": 4,
+      "attendees": 9,
+      "required_features": [
+        "whiteboards"
+      ],
+      "original_room_id": "studio",
+      "original_start_slot": 28
+    },
+    {
+      "id": "galley-proofs",
+      "title": "Galley Proofs",
+      "speaker_ids": [
+        "lane-vogel"
+      ],
+      "duration_slots": 6,
+      "attendees": 40,
+      "required_features": [
+        "slides",
+        "recording"
+      ],
+      "original_room_id": "lecture-b",
+      "original_start_slot": 30
+    },
+    {
+      "id": "ink-that-survives-rain",
+      "title": "Ink That Survives Rain",
+      "speaker_ids": [
+        "isla-kent"
+      ],
+      "duration_slots": 3,
+      "attendees": 42,
+      "required_features": [
+        "slides"
+      ],
+      "original_room_id": "lecture-c",
+      "original_start_slot": 30
+    },
+    {
+      "id": "binding-as-a-civic-act",
+      "title": "Binding as a Civic Act",
+      "speaker_ids": [
+        "hiroshi-mori"
+      ],
+      "duration_slots": 4,
+      "attendees": 33,
+      "required_features": [
+        "slides"
+      ],
+      "original_room_id": "river",
+      "original_start_slot": 32
+    },
+    {
+      "id": "the-quiet-index",
+      "title": "The Quiet Index",
+      "speaker_ids": [
+        "ruth-penhaligon"
+      ],
+      "duration_slots": 4,
+      "attendees": 19,
+      "required_features": [
+        "whiteboards"
+      ],
+      "original_room_id": "loft",
+      "original_start_slot": 32
+    },
+    {
+      "id": "a-workshop-on-white-space",
+      "title": "A Workshop on White Space",
+      "speaker_ids": [
+        "willa-choi"
+      ],
+      "duration_slots": 4,
+      "attendees": 10,
+      "required_features": [
+        "whiteboards"
+      ],
+      "original_room_id": "studio",
+      "original_start_slot": 32
+    },
+    {
+      "id": "the-printer-s-lunch",
+      "title": "The Printer's Lunch",
+      "speaker_ids": [
+        "esme-gold"
+      ],
+      "duration_slots": 3,
+      "attendees": 45,
+      "required_features": [
+        "slides"
+      ],
+      "original_room_id": "lecture-c",
+      "original_start_slot": 33
+    }
+  ],
+  "closure": {
+    "room_id": "main-hall",
+    "start_slot": 18,
+    "end_slot": 28
+  },
+  "notes": "Main Hall closes from 1:30 to 4:00 p.m. Sessions that started before 1:00 p.m. stay where they are.",
+  "parameters": {
+    "seed": 20261215,
+    "slot_minutes": 15,
+    "day_start": "09:00",
+    "day_end": "18:00",
+    "cutoff_slot": 16,
+    "cutoff": "13:00",
+    "closure": {
+      "room_id": "main-hall",
+      "start_slot": 18,
+      "end_slot": 28,
+      "start": "13:30",
+      "end": "16:00"
+    },
+    "reserved_empty": [
+      {
+        "room_id": "lecture-c",
+        "start_slot": 19,
+        "end_slot": 22
+      },
+      {
+        "room_id": "lecture-b",
+        "start_slot": 26,
+        "end_slot": 30
+      },
+      {
+        "room_id": "main-hall",
+        "start_slot": 32,
+        "end_slot": 36
+      }
+    ]
+  }
+}
