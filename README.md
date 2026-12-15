@@ -1,5 +1,11 @@
 # Run of Show
 
+[Open the live demo](https://rudhmilaa-run-of-show.onrender.com/)
+
+Close Main Hall to run a fresh CP-SAT repair. Compare the schedules, publish a version and test a stale publish. Your changes stay in a temporary SQLite database scoped to your session.
+
+The server may take a moment to wake up. The [original GitHub Pages link](https://rudhmilaa.github.io/run-of-show/) redirects here.
+
 A conference organizer already published the day. A room closes. This app repairs the schedule in place, shows the original and the repair side by side, and publishes the repair only when someone asks.
 
 No account and no upload. Open the app and run the seeded Northline Forum.
@@ -53,10 +59,6 @@ Checked alternatives are labeled only from those checks: chosen assignment, cons
 ## Rehearse the demo
 
 Close Main Hall in Northline Forum. Inspect Live Editorial Desk, Atlas Migration Stories and Sponsor Showcase in the change list. Publish the repair, then choose **Test stale publish**. The server rejects the old preview and keeps v2 published. Switch to **Not enough seats** and close Hall. Town Hall should be unplaced. Reset the demo to restore the selected scenario.
-
-## Public walkthrough
-
-[Try Run of Show](https://rudhmilaa.github.io/run-of-show/). Each Pages build runs the solver and checks publishing and conflict handling against a temporary database. The browser uses those results and keeps each visitor’s published versions in memory. Run the local stack above for fresh solver requests and SQLite persistence.
 
 ## Live server
 
