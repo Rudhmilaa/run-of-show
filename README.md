@@ -49,3 +49,7 @@ Live Editorial Desk can sit in only one legal place once the closure, the speake
 The greedy packer takes Lecture B at 3:30 p.m. for Atlas, because that is the first seat that fits, and then cannot place the desk.
 
 Checked alternatives are labeled only from those checks: chosen assignment, constraint violation, or candidate considered.
+
+## Rehearse the demo
+
+Close Main Hall in Northline Forum. Inspect Live Editorial Desk, Atlas Migration Stories and Sponsor Showcase in the change list. Publish the repair, then choose **Test stale publish**. The server rejects the old preview and keeps v2 published. Switch to **Not enough seats** and close Hall. Town Hall should be unplaced. Reset the demo to restore the selected scenario.

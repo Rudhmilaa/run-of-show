@@ -28,6 +28,8 @@ export function App() {
 
   useEffect(() => {
     let cancelled = false;
+    setData(null);
+    setHead(null);
     setRepair(null);
     setBaseAssignments(null);
     setSelectedId(null);
@@ -76,8 +78,8 @@ export function App() {
     }
   }
 
-  async function publish() {
-    if (!repair || !canPublish) return;
+  async function publish(checkStale = false) {
+    if (!repair || !head || busy || (checkStale ? !alreadyPublished : !canPublish)) return;
     setBusy("publish");
     setError(null);
     try {
@@ -122,6 +124,7 @@ export function App() {
           scenario.day_start_label,
         )}`
       : "Close room";
+  const alreadyPublished = Boolean(repair && head && repair.base_version_id !== head.id);
   const canPublish =
     repair !== null &&
     repair.base_version_id === head?.id &&
@@ -141,7 +144,7 @@ export function App() {
         <div className="actions">
           <label>
             Scenario
-            <select value={scenarioId} onChange={(event) => setScenarioId(event.target.value)}>
+            <select disabled={busy !== null} value={scenarioId} onChange={(event) => setScenarioId(event.target.value)}>
               {catalog.map((item) => (
                 <option key={item.id} value={item.id}>
                   {item.name}
@@ -153,9 +156,14 @@ export function App() {
           <button type="button" onClick={closeRoom} disabled={!scenario || !head || busy !== null}>
             {busy === "repair" ? "Repairing…" : closeLabel}
           </button>
-          <button type="button" onClick={publish} disabled={!canPublish || busy !== null}>
+          <button type="button" onClick={() => publish()} disabled={!canPublish || busy !== null}>
             {busy === "publish" ? "Publishing…" : "Publish schedule"}
           </button>
+          {alreadyPublished && (
+            <button type="button" className="ghost" onClick={() => publish(true)} disabled={busy !== null}>
+              Test stale publish
+            </button>
+          )}
           <button type="button" className="ghost" onClick={reset} disabled={busy !== null}>
             {busy === "reset" ? "Resetting…" : "Reset demo"}
           </button>
